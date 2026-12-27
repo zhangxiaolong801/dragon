@@ -334,7 +334,6 @@ CETV4,http://sxydajtvlive.sx.chinamobile.com/PLTV/-/224/3221226142/1.m3u8
 山东教育卫视,http://sxydajtvlive.sx.chinamobile.com/PLTV/-/224/3221226231/1.m3u8
 
 🧞‍CGTN,#genre#
-CGTV,http://sxydajtvlive.sx.chinamobile.com/PLTV/-/224/3221226323/1.m3u8
 CGTN,http://sxydajtvlive.sx.chinamobile.com/PLTV/-/224/3221225774/1.m3u8
 CGTN,http://sxydajtvlive.sx.chinamobile.com/PLTV/-/224/3221226258/1.m3u8
 CGTN,http://sxydajtvlive.sx.chinamobile.com/PLTV/-/224/3221225957/1.m3u8
